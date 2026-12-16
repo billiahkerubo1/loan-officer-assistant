@@ -1,0 +1,61 @@
+sample_id,completion_time,details,paid_in,withdrawn,category
+NEW-001,2026-10-05 02:21:15,Funds received from 0724***808 - SAMUEL W,450.0,,ambiguous_transfer_in
+NEW-002,2026-11-15 00:11:25,Customer Transfer to 0729***889 - GRACE K,,2000.0,personal_transfer_out
+NEW-003,2026-10-31 21:18:38,Funds received from 0731***651 - KEVIN O,1500.0,,ambiguous_transfer_in
+NEW-004,2026-09-23 13:29:54,Funds received from 0724***811 - PETER M,200.0,,ambiguous_transfer_in
+NEW-005,2026-11-25 07:52:49,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,50.0,betting
+NEW-006,2026-10-03 02:06:34,Funds received from 0797***378 - JAMES W,1000.0,,ambiguous_transfer_in
+NEW-007,2026-09-17 17:32:12,Funds received from 0793***582 - PETER K,500.0,,ambiguous_transfer_in
+NEW-008,2026-10-12 08:53:01,Customer Withdrawal At Agent Till 13xxxx - KIRINYAGA AGENCIES,,1000.0,cash_withdrawal
+NEW-009,2026-10-06 22:41:46,Funds received from 0792***845 - KEVIN C,500.0,,ambiguous_transfer_in
+NEW-010,2026-10-22 20:21:48,Funds received from 0715***586 - BRIAN J,800.0,,ambiguous_transfer_in
+NEW-011,2026-09-05 08:43:47,Pay Bill Online to 88xxxx - UTILITY POWER CO Acc. 54xxxxxx,,1500.0,bills_utilities
+NEW-012,2026-09-16 04:46:11,Customer Transfer to 0710***196 - JOHN M,,1000.0,personal_transfer_out
+NEW-013,2026-10-15 07:08:41,Customer Transfer to 0757***964 - LUCY W,,1500.0,personal_transfer_out
+NEW-014,2026-11-29 13:09:54,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,100.0,betting
+NEW-015,2026-11-13 15:49:19,Customer Transfer to 0753***153 - LUCY C,,200.0,personal_transfer_out
+NEW-016,2026-11-11 01:05:31,Funds received from 0728***234 - ESTHER W,150.0,,ambiguous_transfer_in
+NEW-017,2026-10-28 09:06:02,Funds received from 0792***582 - DAVID N,300.0,,ambiguous_transfer_in
+NEW-018,2026-09-06 01:18:38,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,50.0,betting
+NEW-019,2026-10-16 01:42:40,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,100.0,betting
+NEW-020,2026-10-20 01:22:20,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,500.0,betting
+NEW-021,2026-09-07 09:05:54,Funds received from 0769***894 - JAMES O,650.0,,ambiguous_transfer_in
+NEW-022,2026-11-26 07:22:12,Customer Transfer to 0745***102 - JAMES C,,500.0,personal_transfer_out
+NEW-023,2026-11-13 13:11:12,Funds received from 0750***157 - LUCY W,300.0,,ambiguous_transfer_in
+NEW-024,2026-09-01 07:29:54,Funds received from 0767***694 - ANN M,300.0,,ambiguous_transfer_in
+NEW-025,2026-11-03 20:27:58,Funds received from 0741***558 - DAVID K,650.0,,ambiguous_transfer_in
+NEW-026,2026-10-21 18:45:35,Funds received from 0735***485 - JANE M,650.0,,ambiguous_transfer_in
+NEW-027,2026-10-05 00:31:48,Funds received from 0750***721 - JAMES O,800.0,,ambiguous_transfer_in
+NEW-028,2026-09-13 17:30:59,Funds received from 0737***656 - FAITH C,500.0,,ambiguous_transfer_in
+NEW-029,2026-10-16 16:49:15,Funds received from 0732***433 - ANN J,800.0,,ambiguous_transfer_in
+NEW-030,2026-10-04 21:06:12,Funds received from 0779***945 - ESTHER M,450.0,,ambiguous_transfer_in
+NEW-031,2026-10-03 14:46:46,Promotion Payment from 29xxxx - BETTING CO A,500.0,,betting
+NEW-032,2026-11-17 22:10:26,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,200.0,betting
+NEW-033,2026-09-18 17:45:11,OD Loan Repayment to 23xxxx - OVERDRAFT SERVICE,,1200.0,loan_repayment
+NEW-034,2026-11-04 05:32:38,Airtime Purchase,,50.0,airtime_data
+NEW-035,2026-10-09 12:06:11,Funds received from 0789***447 - ANN N,500.0,,ambiguous_transfer_in
+NEW-036,2026-11-23 09:35:17,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,50.0,betting
+NEW-037,2026-11-01 14:07:40,Funds received from 0729***127 - KEVIN O,250.0,,ambiguous_transfer_in
+NEW-038,2026-09-24 19:34:12,Funds received from 0714***115 - FAITH C,1200.0,,ambiguous_transfer_in
+NEW-039,2026-10-03 03:37:12,Funds received from 0767***884 - MARY K,300.0,,ambiguous_transfer_in
+NEW-040,2026-09-12 02:47:47,Funds received from 0736***921 - JOHN M,500.0,,ambiguous_transfer_in
+NEW-041,2026-10-02 23:13:08,Funds received from 0729***540 - BRIAN W,650.0,,ambiguous_transfer_in
+NEW-042,2026-11-06 10:47:08,Funds received from 0742***498 - GRACE A,150.0,,ambiguous_transfer_in
+NEW-043,2026-10-17 14:04:42,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,500.0,betting
+NEW-044,2026-11-04 12:12:33,Funds received from 0741***686 - FAITH K,250.0,,ambiguous_transfer_in
+NEW-045,2026-11-11 04:34:48,Funds received from 0714***642 - JAMES K,450.0,,ambiguous_transfer_in
+NEW-046,2026-10-11 22:35:05,Funds received from 0766***143 - ANN M,250.0,,ambiguous_transfer_in
+NEW-047,2026-09-20 06:19:15,Funds received from 0727***329 - PETER K,450.0,,ambiguous_transfer_in
+NEW-048,2026-10-01 09:40:17,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,50.0,betting
+NEW-049,2026-10-19 16:13:14,Funds received from 0763***905 - BRIAN K,500.0,,ambiguous_transfer_in
+NEW-050,2026-11-28 20:31:51,Funds received from 0764***729 - LUCY A,650.0,,ambiguous_transfer_in
+NEW-051,2026-09-16 23:04:04,Funds received from 0743***362 - PETER W,650.0,,ambiguous_transfer_in
+NEW-052,2026-09-24 00:06:41,Funds received from 0787***636 - MARY C,450.0,,ambiguous_transfer_in
+NEW-053,2026-09-12 20:51:39,Funds received from 0760***709 - FAITH J,650.0,,ambiguous_transfer_in
+NEW-054,2026-11-19 10:51:11,Funds received from 0746***116 - JAMES O,500.0,,ambiguous_transfer_in
+NEW-055,2026-11-23 16:55:17,Pay Bill Online to 29xxxx - BETTING CO A Acc. 07xxxxxxxx,,500.0,betting
+NEW-056,2026-10-31 06:27:17,Funds received from 0792***144 - JAMES O,200.0,,ambiguous_transfer_in
+NEW-057,2026-09-15 12:21:39,Customer Transfer to 0726***667 - RUTH W,,2000.0,personal_transfer_out
+NEW-058,2026-11-14 07:37:44,Funds received from 0744***331 - JOHN A,200.0,,ambiguous_transfer_in
+NEW-059,2026-09-11 14:44:33,Savings Deposit - LOCK SAVINGS ACCOUNT,,5000.0,savings
+NEW-060,2026-09-13 03:40:09,Funds received from 0782***477 - ESTHER N,200.0,,ambiguous_transfer_in

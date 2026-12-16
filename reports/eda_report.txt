@@ -1,0 +1,180 @@
+LOAN OFFICER ASSISTANT - EXPLORATORY DATA ANALYSIS
+============================================================
+
+1. DATASET OVERVIEW
+Total transactions: 455
+Columns: ['applicant_id', 'receipt_no', 'completion_time', 'details', 'transaction_status', 'paid_in', 'withdrawn', 'balance']
+Date range: 2026-09-01 07:29:54 to 2026-11-30 15:54:03
+Applicants: 3
+
+2. ORIGINAL MISSING VALUES
+Missing values before any treatment:
+  paid_in: 200
+  withdrawn: 255
+  balance: 0
+
+3. NUMERIC CONVERSION FAILURES
+  paid_in: 0
+  withdrawn: 0
+  balance: 0
+
+4. PAID_IN / WITHDRAWN MISSINGNESS PATTERNS
+These patterns help assess whether missing values are structural.
+  both_paid_in_and_withdrawn_missing: 0
+  paid_in_missing_with_withdrawn_present: 200
+  withdrawn_missing_with_paid_in_present: 255
+  neither_amount_missing: 0
+
+5. MISSINGNESS TREATMENT
+Rows with both amounts missing: 0
+Rows with inferred zero paid_in: 200
+Rows with inferred zero withdrawn: 255
+Only the missing side is set to zero when the opposite amount exists.
+Rows with both amounts missing remain unresolved.
+Unresolved rows are excluded from financial totals.
+Missing balances are not imputed.
+
+6. OTHER DATA QUALITY CHECKS
+Duplicate receipt numbers: 0
+Invalid dates: 0
+Transaction statuses:
+  Completed: 454
+  Failed: 1
+
+7. TRANSACTIONS BY APPLICANT
+  A-101: 227
+  A-103: 158
+  A-102: 70
+
+8. LABEL SAMPLE DISTRIBUTION
+  business_income: 16
+  betting: 8
+  loan_disbursement: 7
+  supplier_payment: 6
+  betting_winnings: 5
+  loan_repayment: 4
+  personal_transfer_in: 3
+  cash_withdrawal: 2
+  airtime_data: 2
+  farm_inputs: 2
+  personal_transfer_out: 2
+  ambiguous_transfer_in: 1
+  reversal: 1
+  failed_ignore: 1
+
+9. APPLICANT CASH FLOW
+applicant_id  transaction_count  gross_inflows  gross_outflows  average_balance  minimum_balance  net_cash_flow
+       A-101                227       140250.0        132700.0     31244.405286              1.0         7550.0
+       A-102                 70       122600.0         96200.0     25537.571429             19.0        26400.0
+       A-103                157        69000.0         65700.0     14813.350318              4.0         3300.0
+
+10. MONTHLY CASH FLOW
+applicant_id   month  transaction_count  gross_inflows  gross_outflows  average_balance  minimum_balance  net_cash_flow
+       A-101 2026-09                 77        27700.0         60950.0      2407.207792              1.0       -33250.0
+       A-101 2026-10                 72        78250.0         29200.0     34279.291667              2.0        49050.0
+       A-101 2026-11                 78        34300.0         42550.0     56910.461538          45022.0        -8250.0
+       A-102 2026-09                 20        34300.0         46000.0     12174.000000             19.0       -11700.0
+       A-102 2026-10                 34        47500.0         31300.0     24383.705882           6219.0        16200.0
+       A-102 2026-11                 16        40800.0         18900.0     44694.000000          22019.0        21900.0
+       A-103 2026-09                 54        35300.0         22650.0      6927.481481              4.0        12650.0
+       A-103 2026-10                 54        15500.0         21350.0     21793.814815          17154.0        -5850.0
+       A-103 2026-11                 49        18200.0         21700.0     15811.142857          10804.0        -3500.0
+
+11. APPLICANT PROFILES
+{
+  "applicants": [
+    {
+      "applicant_id": "A-101",
+      "name": "Wanjiru Kamau (fictional)",
+      "product": "SME stock loan",
+      "business": "Retail shop, Kayole",
+      "phone": "0700 000 101",
+      "email": "a101@example.com",
+      "loan_requested_kes": 60000
+    },
+    {
+      "applicant_id": "A-102",
+      "name": "Joseph Mwangi (fictional)",
+      "product": "Agri dairy loan",
+      "business": "Dairy farmer, 6 cows, Kirinyaga",
+      "phone": "0700 000 102",
+      "email": "a102@example.com",
+      "loan_requested_kes": 90000
+    },
+    {
+      "applicant_id": "A-103",
+      "name": "Kevin Otieno (fictional)",
+      "product": "SME working-capital loan",
+      "business": "Phone accessories hawker, Nairobi CBD",
+      "phone": "0700 000 103",
+      "email": "a103@example.com",
+      "loan_requested_kes": 50000
+    }
+  ]
+}
+
+12. CALENDAR DATA
+{
+  "owner": "Loan officer (fictional)",
+  "timezone": "Africa/Nairobi",
+  "today": "2026-12-14",
+  "events": [
+    {
+      "id": "e1",
+      "title": "Branch team stand-up",
+      "start": "2026-12-14T08:30",
+      "end": "2026-12-14T09:00",
+      "attendees": []
+    },
+    {
+      "id": "e2",
+      "title": "Site visit: A-101 shop",
+      "start": "2026-12-15T10:00",
+      "end": "2026-12-15T11:30",
+      "attendees": [
+        "a101@example.com"
+      ]
+    },
+    {
+      "id": "e3",
+      "title": "Credit committee",
+      "start": "2026-12-15T14:00",
+      "end": "2026-12-15T16:00",
+      "attendees": []
+    },
+    {
+      "id": "e4",
+      "title": "Lunch",
+      "start": "2026-12-16T13:00",
+      "end": "2026-12-16T14:00",
+      "attendees": []
+    },
+    {
+      "id": "e5",
+      "title": "Weekly portfolio review",
+      "start": "2026-12-17T15:00",
+      "end": "2026-12-17T16:00",
+      "attendees": [
+        "manager@example.com"
+      ]
+    },
+    {
+      "id": "e6",
+      "title": "Farm visit: A-102",
+      "start": "2026-12-18T09:00",
+      "end": "2026-12-18T12:00",
+      "attendees": [
+        "a102@example.com"
+      ]
+    }
+  ]
+}
+
+IMPORTANT LIMITATIONS
+A missing amount is not automatically evidence of zero.
+A missing side is treated as a structural zero only when
+the opposite transaction amount is recorded.
+Rows with both amounts missing are excluded from totals.
+Gross inflows are not verified business income.
+Classification is required before lending analysis.
+Failed transactions are excluded from financial totals.

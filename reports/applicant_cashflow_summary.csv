@@ -1,0 +1,4 @@
+applicant_id,months_observed,monthly_business_income_mean,business_income_total,total_inflows,total_outflows,net_cash_flow,betting_outflows,loan_repayments,supplier_payments,farm_input_payments,business_income_monthly_average
+A-101,3,31750.0,95250.0,140250.0,132700.0,7550.0,150.0,0.0,61500.0,0.0,31750.0
+A-102,3,33600.0,100800.0,122600.0,96200.0,26400.0,0.0,19500.0,0.0,24600.0,33600.0
+A-103,3,0.0,0.0,69000.0,65700.0,3300.0,25850.0,11000.0,0.0,0.0,0.0

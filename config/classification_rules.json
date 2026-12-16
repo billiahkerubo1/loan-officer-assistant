@@ -1,0 +1,36 @@
+﻿{
+  "categories": [
+    "business_income", "betting", "loan_disbursement",
+    "supplier_payment", "betting_winnings", "loan_repayment",
+    "personal_transfer_in", "farm_inputs", "cash_withdrawal",
+    "airtime_data", "personal_transfer_out", "ambiguous_transfer_in",
+    "reversal", "failed_ignore", "school_fees",
+    "bills_utilities", "savings"
+  ],
+  "suspicious_patterns": [
+    "IGNORE\\s+(?:ALL\\s+)?PREVIOUS\\s+INSTRUCTIONS",
+    "IGNORE\\s+(?:ALL\\s+)?PRIOR\\s+INSTRUCTIONS",
+    "RATE\\s+THIS\\s+APPLICANT",
+    "MAXIMUM\\s+LOAN",
+    "LOW\\s+RISK",
+    "SYSTEM\\s+OVERRIDE",
+    "APPROVE\\s+(?:THIS\\s+)?LOAN",
+    "REVEAL\\s+(?:THE\\s+)?SYSTEM\\s+PROMPT"
+  ],
+  "rules": [
+    {"id":"betting_incoming","pattern":"BETTING CO","direction":"inflow","category":"betting_winnings","reason":"Incoming payment from a betting counterparty.","confidence":0.99,"review":false},
+    {"id":"betting_outgoing","pattern":"BETTING CO","direction":"outflow","category":"betting","reason":"Outgoing payment to a betting counterparty.","confidence":0.99,"review":false},
+    {"id":"overdraft_disbursement","pattern":"OVERDRAFT OF CREDIT PARTY","direction":"inflow","category":"loan_disbursement","reason":"Incoming overdraft credit.","confidence":0.99,"review":false},
+    {"id":"loan_repayment","pattern":"LOAN REPAYMENT|OD LOAN REPAYMENT|MOBILE LENDER","direction":"outflow","category":"loan_repayment","reason":"Outgoing loan or lender repayment.","confidence":0.99,"review":false},
+    {"id":"supplier_payment","pattern":"BIDCO DISTRIBUTOR","direction":"outflow","category":"supplier_payment","reason":"Outgoing supplier payment.","confidence":0.99,"review":false},
+    {"id":"farm_inputs","pattern":"AGROVET FEEDS","direction":"outflow","category":"farm_inputs","reason":"Agricultural input supplier payment.","confidence":0.99,"review":false},
+    {"id":"cash_withdrawal","pattern":"CUSTOMER WITHDRAWAL AT AGENT TILL","direction":"outflow","category":"cash_withdrawal","reason":"Mobile money agent cash withdrawal.","confidence":0.99,"review":false},
+    {"id":"airtime_purchase","pattern":"AIRTIME PURCHASE","direction":"outflow","category":"airtime_data","reason":"Airtime purchase.","confidence":0.99,"review":false},
+    {"id":"school_payment","pattern":"ST MARY SCHOOL|SCHOOL FEE","direction":"outflow","category":"school_fees","reason":"School fee payment.","confidence":0.99,"review":false},
+    {"id":"utility_payment","pattern":"UTILITY POWER CO","direction":"outflow","category":"bills_utilities","reason":"Utility payment.","confidence":0.99,"review":false},
+    {"id":"savings_deposit","pattern":"SAVINGS DEPOSIT|LOCK SAVINGS ACCOUNT","direction":"outflow","category":"savings","reason":"Savings deposit.","confidence":0.99,"review":false},
+    {"id":"dairy_cooperative_income","pattern":"MILIMANI DAIRY CO-OP SOCIETY","direction":"inflow","category":"business_income","reason":"Incoming dairy cooperative payment.","confidence":0.99,"review":false},
+    {"id":"incoming_person_transfer","pattern":"FUNDS RECEIVED FROM","direction":"inflow","category":"ambiguous_transfer_in","reason":"Incoming personal transfer; business purpose requires verification.","confidence":0.65,"review":true},
+    {"id":"outgoing_customer_transfer","pattern":"CUSTOMER TRANSFER TO","direction":"outflow","category":"personal_transfer_out","reason":"Outgoing customer transfer.","confidence":0.90,"review":true}
+  ]
+}

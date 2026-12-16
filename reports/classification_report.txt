@@ -1,0 +1,161 @@
+TRANSACTION CLASSIFICATION EVALUATION
+=======================================================
+
+Labelled transactions evaluated: 60
+Correct predictions: 41
+Incorrect predictions: 19
+Accuracy: 0.6833
+
+MACRO AVERAGES (categories with labelled support)
+Precision: 0.7893
+Recall:    0.8571
+F1-score:  0.7925
+
+WEIGHTED AVERAGES
+Precision: 0.6675
+Recall:    0.6833
+F1-score:  0.6683
+
+CATEGORY-LEVEL METRICS
+             category  true_positives  false_positives  false_negatives  support  predicted_count  precision  recall  f1_score
+      business_income               0                0               16       16                0       0.00     0.0  0.000000
+              betting               8                0                0        8                8       1.00     1.0  1.000000
+    loan_disbursement               7                0                0        7                7       1.00     1.0  1.000000
+     supplier_payment               6                0                0        6                6       1.00     1.0  1.000000
+     betting_winnings               5                0                0        5                5       1.00     1.0  1.000000
+       loan_repayment               4                0                0        4                4       1.00     1.0  1.000000
+ personal_transfer_in               0                0                3        3                0       0.00     0.0  0.000000
+          farm_inputs               2                0                0        2                2       1.00     1.0  1.000000
+      cash_withdrawal               2                0                0        2                2       1.00     1.0  1.000000
+         airtime_data               2                0                0        2                2       1.00     1.0  1.000000
+personal_transfer_out               2                0                0        2                2       1.00     1.0  1.000000
+ambiguous_transfer_in               1               19                0        1               20       0.05     1.0  0.095238
+             reversal               1                0                0        1                1       1.00     1.0  1.000000
+        failed_ignore               1                0                0        1                1       1.00     1.0  1.000000
+          school_fees               0                0                0        0                0        NaN     NaN       NaN
+      bills_utilities               0                0                0        0                0        NaN     NaN       NaN
+              savings               0                0                0        0                0        NaN     NaN       NaN
+
+CATEGORIES WITHOUT LABELLED EXAMPLES
+school_fees, bills_utilities, savings
+
+MISCLASSIFIED EXAMPLES
+Receipt: W78N6G71PU
+Applicant: A-101
+Description: Funds received from 0772***401 - MARY A
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: 8RCDVAPAAV
+Applicant: A-101
+Description: Funds received from 0720***105 - MARY W
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: BT2CM8Q6XX
+Applicant: A-101
+Description: Funds received from 0782***527 - KEVIN K
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: ATPHCUG7L1
+Applicant: A-101
+Description: Funds received from 0773***401 - JOHN C
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: N69J51C8JG
+Applicant: A-101
+Description: Funds received from 0732***493 - SAMUEL A
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: K9P3X5QE1C
+Applicant: A-101
+Description: Funds received from 0751***224 - JAMES J
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: PT7JWZ1NKK
+Applicant: A-101
+Description: Funds received from 0740***314 - FAITH K
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: UF2LJV820K
+Applicant: A-101
+Description: Funds received from 0738***584 - SAMUEL K
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: MQ7QP04WG2
+Applicant: A-101
+Description: Funds received from 0787***439 - JOHN M
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: GQZE2FSW3V
+Applicant: A-101
+Description: Funds received from 0787***910 - GRACE O
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: YLYPHTPUTJ
+Applicant: A-101
+Description: Funds received from 0752***517 - ANN K
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: S2689BQJD9
+Applicant: A-101
+Description: Funds received from 0786***996 - JAMES C
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: CB5T9WHUHA
+Applicant: A-101
+Description: Funds received from 0783***540 - DAVID O
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: QY50DWSF55
+Applicant: A-101
+Description: Funds received from 0755***599 - MARY M
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: Q0JX1PV0SY
+Applicant: A-101
+Description: Funds received from 0798***780 - DAVID K
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: J0NA63YL9B
+Applicant: A-101
+Description: Funds received from 0747***402 - ANN O
+Actual category: business_income
+Predicted category: ambiguous_transfer_in
+
+Receipt: ULCT27AEHJ
+Applicant: A-102
+Description: Funds received from 0752***644 - SAMUEL K
+Actual category: personal_transfer_in
+Predicted category: ambiguous_transfer_in
+
+Receipt: 58QG9TZRGT
+Applicant: A-102
+Description: Funds received from 0720***698 - FAITH O
+Actual category: personal_transfer_in
+Predicted category: ambiguous_transfer_in
+
+Receipt: NBJRJX6D94
+Applicant: A-103
+Description: Funds received from 0733***801 - JAMES K
+Actual category: personal_transfer_in
+Predicted category: ambiguous_transfer_in
+
+EVALUATION LIMITATIONS
+These are development-set metrics because the labelled examples were inspected during rule development.
+They should not be interpreted as independent production-test performance.
+Categories without labelled examples cannot be independently evaluated from this sample.
+Rule-based confidence values are heuristic indicators, not calibrated probabilities.

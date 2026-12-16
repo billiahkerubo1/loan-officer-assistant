@@ -1,0 +1,4 @@
+applicant_id,transaction_count,gross_inflows,gross_outflows,average_balance,minimum_balance,net_cash_flow
+A-101,227,140250.0,132700.0,31244.40528634361,1.0,7550.0
+A-102,70,122600.0,96200.0,25537.571428571428,19.0,26400.0
+A-103,157,69000.0,65700.0,14813.350318471337,4.0,3300.0
